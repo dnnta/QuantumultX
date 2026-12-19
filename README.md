@@ -31,7 +31,7 @@ Quantumult X 公开配置，主配置位于 [`profile/QX_Config.conf`](profile/Q
 
 ### 📋 规则集成
 
-- **国内直连**：Apple、微信、国内媒体、ChinaMax 规则交由 `DIRECT` 策略（默认直连）处理，常用金融服务与局域网直连
+- **国内直连**：Apple、微信、国内媒体、ChinaMax 规则交由 `🇨🇳 Direct` 策略（默认直连）处理，常用金融服务与局域网直连
 - **国际服务**：Global 国际规则与兜底分流统一交由 `Global` 策略处理
 - **广告拦截**：AWAvenue 与 Advertising 规则统一交由 `Ads` 策略处理
 
@@ -39,8 +39,8 @@ Quantumult X 公开配置，主配置位于 [`profile/QX_Config.conf`](profile/Q
 
 | 策略 | 用途 | 节点选择 |
 |------|------|----------|
-| `Global` | 国际流量总策略与兜底 | `proxy`、九个地区优选、`Other`、`DIRECT` |
-| `DIRECT` | 国内与直连服务 | 默认 `direct`，可按需切换 `Global` |
+| `Global` | 国际流量总策略与兜底 | `proxy`、九个地区优选、`Other`、`direct` |
+| `🇨🇳 Direct` | 国内与直连服务 | 默认 `direct`，可按需切换 `Global` |
 | `🇭🇰 HK` / `🇹🇼 TW` / `🇯🇵 JP` / `🇸🇬 SG` / `🇺🇸 US` / `🇰🇷 KR` / `🇬🇧 UK` / `🇩🇪 DE` / `🇳🇱 NL` | 地区节点自动优选 | 按节点名称正则匹配并定期测速 |
 | `US Dest-hash` | 美国节点会话保持 | 按目标地址稳定选择美国节点 |
 | `Other` | 其他可用节点 | 排除地区、套餐、流量与客服类节点名称 |
