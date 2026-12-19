@@ -2,12 +2,6 @@
 
 Quantumult X 公开配置，主配置位于 [`profile/QX_Config.conf`](profile/QX_Config.conf)。
 
-## 📱 配置预览
-
-| 策略列表 | 策略列表 |
-| :---: | :---: |
-| <img src="https://cdn.jsdelivr.net/gh/curtinp118/QuantumultX@main/icons/home1.jpeg" width="360" /> | <img src="https://cdn.jsdelivr.net/gh/curtinp118/QuantumultX@main/icons/home2.jpeg" width="360" /> |
-
 ## 🚀 快速开始
 
 ### 1. 导入配置
@@ -25,21 +19,11 @@ Quantumult X 公开配置，主配置位于 [`profile/QX_Config.conf`](profile/Q
 
 编辑 `[server_remote]` 部分添加你的机场订阅链接。
 
-### 3. MITM 证书
-
-默认配置已去掉重写规则，通常无需开启 MITM。如后续自行添加需要解密 HTTPS 的规则：
-
-1. 在 Quantumult X 中开启 MITM
-2. 安装并信任证书
-3. 按需配置对应的 hostname
-
-公开配置仅保留证书占位符，请勿上传本地生成的 `passphrase` 与 `p12`。
-
 ## ✨ 主要特性
 ### 🔧 完整配置
 
 - **智能分流**：国内直连、国外代理与广告拦截
-- **地区策略**：香港、台湾、日本、新加坡、美国、韩国、英国节点自动优选
+- **地区策略**：香港、台湾、日本、新加坡、美国、韩国、英国、德国节点自动优选
 - **策略优选**：支持手动选择、延迟测试、美国节点目标地址哈希
 - **DNS**：使用阿里 DNS 与腾讯 DNS 的 DoH 服务，支持优先尝试 DoH3
 - **IPv6 控制**：默认禁用 AAAA 解析，降低双栈环境下的分流偏差
@@ -55,8 +39,8 @@ Quantumult X 公开配置，主配置位于 [`profile/QX_Config.conf`](profile/Q
 
 | 策略 | 用途 | 节点选择 |
 |------|------|----------|
-| `Global` | 国际流量总策略与兜底 | `proxy`、七个地区优选、`Other`、`direct` |
-| `HK/TW/JP/SG/US/KR/UK Fast` | 地区节点自动优选 | 按节点名称正则匹配并定期测速 |
+| `Global` | 国际流量总策略与兜底 | `proxy`、八个地区优选、`Other`、`direct` |
+| `HK/TW/JP/SG/US/KR/UK/DE Fast` | 地区节点自动优选 | 按节点名称正则匹配并定期测速 |
 | `US Dest-hash` | 美国节点会话保持 | 按目标地址稳定选择美国节点 |
 | `Other` | 其他可用节点 | 排除地区、套餐、流量与客服类节点名称 |
 | `Ads` | 广告规则 | 拒绝或直连 |
@@ -65,9 +49,9 @@ Quantumult X 公开配置，主配置位于 [`profile/QX_Config.conf`](profile/Q
 
 本仓库中的 `QX_Config.conf` 为公开配置：
 - ✅ 所有规则链接都是公开的
-- ✅ 节点地址、订阅 URL 和 MITM 证书均使用注释占位符
+- ✅ 节点地址与订阅 URL 均使用注释占位符
 - ✅ 个人订阅 Token、节点密码仅保存在本地
-- ✅ 主配置不绑定设备 ID，不包含重写、脚本与手动检测任务
+- ✅ 主配置不绑定设备 ID，不包含重写、MITM、脚本与手动检测任务
 
 ## 🤝 特别鸣谢
 
