@@ -18,12 +18,9 @@ Quantumult X 公开配置，主配置位于 [`profile/QX_Config.conf`](profile/Q
 2. 选择「下载」或「从文件导入」
 3. 复制以下地址：
    ```
-   https://raw.githubusercontent.com/curtinp118/QuantumultX/refs/heads/main/profile/QX_Config.conf
+   https://raw.githubusercontent.com/dnnta/QuantumultX/refs/heads/main/profile/QX_Config.conf
    ```
-   CDN配置链接：
-   ```
-   https://cdn.jsdelivr.net/gh/curtinp118/QuantumultX@main/profile/QX_Config.conf
-   ```
+
 ### 2. 配置订阅
 
 编辑 `[server_remote]` 部分添加你的机场订阅链接。
